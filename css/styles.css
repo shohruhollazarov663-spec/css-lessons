@@ -1,0 +1,11 @@
+.heading3 {
+  text-align: center;
+  color: blueviolet;
+}
+.btn {
+  background-color: cornflowerblue;
+  color: aliceblue;
+  padding: 12px 24px;
+  font-size: 20px;
+  border-radius: 12px;
+}
