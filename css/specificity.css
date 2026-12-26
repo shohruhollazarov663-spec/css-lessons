@@ -1,0 +1,13 @@
+/* CSS SPECIFICITY QOIDASI */
+/* !IMPORTTANT > INLINE STYLES > ID SELECTOR > CLASS VA ATTRIBUTE SELECTOR > TAG SELECTOR */
+#heading1 {
+  color: red;
+}
+.heading {
+  font-size: 48px;
+  color: blue !important;
+}
+h1 {
+  font-size: 24px;
+  color: yellow;
+}
