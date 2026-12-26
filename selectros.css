@@ -1,0 +1,35 @@
+/* css syntax */
+/* selector {
+    propertry: value;
+    }*/
+/*5. universal selector */
+* {
+  margin: 5;
+}
+/* 1.element (tag) selector*/
+h1 {
+  color: brown;
+}
+p {
+  background-color: blue;
+  color: aliceblue;
+  text-align: center;
+}
+h1 {
+  text-align: center;
+}
+/* 2.class selector */
+.btn {
+  background-color: blue;
+  color: aliceblue;
+  padding: 6px 18px;
+  border-radius: 12px;
+}
+#home {
+  color: aquamarine;
+}
+/*attribute seloctor  */
+[disabled] {
+  color: blueviolet;
+  background-color: aqua;
+}
